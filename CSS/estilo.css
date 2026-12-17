@@ -6,7 +6,8 @@
 
 body {
     font-size: 1em;
-    font-family: cursive;
+    line-height: 1.5;
+    font-family: system-ui, "Segoe UI", sans-serif;
     background: #e6e6e6;
 }
 
@@ -28,9 +29,10 @@ body {
 }
 
 #area-principal {
-    width: 920px;
+    max-width: 920px;
     margin: 0 auto;
     padding: 15px;
+    overflow: hidden;
 }
 
 #area-postagens {
@@ -71,7 +73,7 @@ a {
 
 /*links não visitados e links visitados*/
 a:link, a:visited  {
-    color: #fa0e06;
+    color: #b3261e;
 }
 
 /*links hover, passa o cursor sobre o link*/
@@ -81,13 +83,13 @@ a:hover {
 
 /*links não visitados e links visitados*/
 #area-cabecalho a:link, #area-cabecalho a:visited  {
-    color: white;
+    color: #332800;
     padding: 8px 12px;
 }
 
 /*links hover, passa o cursor sobre o link*/
 #area-cabecalho a:hover {
-    color: #f7b600;
+    color: #332800;
     background: white;
     text-decoration: none;
 }
@@ -102,7 +104,7 @@ h1 {
 }
 
 h2 {
-    color: #f7b600;
+    color: #333;
 }
 
 h3 {
@@ -140,6 +142,21 @@ h3 {
     padding: 5px;
 }
 
+.postagem img {
+    display: block;
+    max-width: 100%;
+    margin-bottom: 12px;
+}
 
+.postagem-lateral:last-child {
+    border-bottom: none;
+}
 
-
+/* Telas pequenas */
+@media (max-width: 950px) {
+    #area-postagens,
+    #area-lateral {
+        float: none;
+        width: auto;
+    }
+}

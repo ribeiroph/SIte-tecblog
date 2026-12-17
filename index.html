@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TecBlog</title>
 
-    <link rel="stylesheet" text="text/css" href="CSS/estilo.css">
-
-    </style>
+    <link rel="stylesheet" href="CSS/estilo.css">
 
 </head>
 <body>
@@ -19,68 +17,45 @@
         </div>
         <div id="area-menu">
             <a href="index.html">Home</a>
-            <a href="jogos.html">Jogos</a>
-            <a href="celulares.html"> Celulares</a>
-            <a href="informatica.html">Informática</a>
-            <a href="eletronicos.html">Eletrônicos</a>
+            <a href="#computador">Computadores</a>
+            <a href="#eletronicos">Eletrônicos</a>
         </div>
 
     </div>
 
     <div id="area-principal">
         
-        <!--Abertura de Postagem-->
+        <!--Abertura de Postagens-->
         <div id="area-postagens">
-            
-            <div class="postagem">
-                <h2>Titulo da Postagem</h2>
-                    <span class="data-postagem">publicado 20 de março de 2022</span>
-                    <img width="620px" src="Imagens/imagem1.jpg" alt="">
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium ipsa reiciendis, quasi maiores corrupti numquam necessitatibus optio. Nihil assumenda recusandae quam molestiae, sit quis fugit, rem, ullam enim sunt et?
-                    </p>
-                    <a href="">Leia mais</a>
-            </div><!--// Fechamento de Postagem-->
 
-            <div class="postagem">
-                <h2>Titulo da Postagem 2</h2>
-                    <span class="data-postagem">publicado 10 de março de 2022</span>
-                    <img width="620px" src="Imagens/imagem2.jpg" alt="">
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium ipsa reiciendis, quasi maiores corrupti numquam necessitatibus optio. Nihil assumenda recusandae quam molestiae, sit quis fugit, rem, ullam enim sunt et?
-                    </p>
-                    <a href="">Leia mais</a>
-            </div><!--// Fechamento de Postagem-->
-        </div>
+            <article id="computador" class="postagem">
+                <h2>Como montar um cantinho de estudos</h2>
+                <span class="data-postagem">Publicado em 20 de março de 2022</span>
+                <img src="Imagens/imagem1.jpg" alt="Notebook e xícara de café sobre uma mesa de madeira">
+                <p>Uma mesa organizada, boa luz e poucos aparelhos por perto já ajudam a manter o foco. Comece pelo que você tem e ajuste aos poucos.</p>
+            </article>
+
+            <article id="eletronicos" class="postagem">
+                <h2>Notebook, tablet ou computador de mesa?</h2>
+                <span class="data-postagem">Publicado em 10 de março de 2022</span>
+                <img src="Imagens/imagem2.jpg" alt="Computador, notebook e tablet lado a lado">
+                <p>O notebook vai com você, o computador de mesa rende mais pelo mesmo preço e o tablet é ótimo para ler. A escolha depende de onde você mais usa.</p>
+            </article>
+
+        </div><!--Fechamento de Postagens-->
+
         <div id="area-lateral">
-            
+
             <div class="conteudo-lateral">
                 <h3>Postagens recentes</h3>
-                <div class="postagem-lateral">
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. </p>
-                    <a href="">Leia mais</a>
-                </div>
+                <div class="postagem-lateral"><a href="#computador">Como montar um cantinho de estudos</a></div>
+                <div class="postagem-lateral"><a href="#eletronicos">Notebook, tablet ou computador de mesa?</a></div>
             </div>
-
-                <div class="postagem-lateral" style="border-bottom: none;">
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. </p>
-                <a href="">Leia mais</a>
-                </div>
-
-                <div class="conteudo-lateral">
-                    <h3>Categorias</h3>
-                    
-                    <a href="index.html">Home</a><br>
-                    <a href="jogos.html">Jogos</a><br>
-                    <a href="celulares.html"> Celulares</a><br>
-                    <a href="informatica.html">Informática</a><br>
-                    <a href="eletronicos.html">Eletrônicos</a><br>
-                </div>
 
         </div>
 
         <div id="rodape">
-            Todos os direitos reservados
+            TecBlog. Projeto de estudo.
         </div>
 
     </div>
